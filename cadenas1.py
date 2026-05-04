@@ -1,0 +1,6 @@
+texto = input("Escribe una palabra de 5 letras: ")
+print(texto[0])
+print(texto[1])
+print(texto[2])
+print(texto[3])
+print(texto[4])

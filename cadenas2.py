@@ -1,0 +1,6 @@
+nombre= input("Escribe tu nombre: ")
+apellido1= input("Escribe tu primer apellido: ")
+apellido2= input("Escribe tu segundo apellido: ")
+print("Nombre en minúsculas:", nombre.lower(), apellido1.lower(),apellido2.lower()) 
+print("Nombre en mayúsculas:", nombre.upper(), apellido1.upper(),apellido2.upper())
+print(nombre[0].upper()+"."+apellido1[0].upper()+"."+apellido2[0].upper()+".")  
